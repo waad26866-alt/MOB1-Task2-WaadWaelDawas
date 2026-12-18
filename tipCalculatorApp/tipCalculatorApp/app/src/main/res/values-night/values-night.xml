@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#171214</color>
+    <color name="field_fill">#36252B</color>
+    <color name="field_line">#D99AA9</color>
+    <color name="text_primary">#F6ECEF</color>
+    <color name="text_hint">#C8B2B8</color>
+    <color name="switch_thumb">#E5B3C0</color>
+    <color name="switch_track">#4A333A</color>
+</resources>
+
+
