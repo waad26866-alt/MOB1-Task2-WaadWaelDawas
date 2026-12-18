@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_screen">#FAF5F2</color>
+    <color name="background_card">#F5E6E0</color>
+    <color name="text">#231F20</color>
+</resources>
