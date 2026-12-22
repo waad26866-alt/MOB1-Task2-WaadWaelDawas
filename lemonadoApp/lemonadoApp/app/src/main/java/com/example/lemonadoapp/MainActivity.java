@@ -17,10 +17,10 @@ public class MainActivity extends AppCompatActivity {
     private static final String STATE_KEY = "state";
     private static final String SQUEEZE_KEY = "squeeze";
     private final int[] images = {
-            R.drawable.tree,
-            R.drawable.lemon,
-            R.drawable.juice,
-            R.drawable.empty
+            R.drawable.lemon_tree,
+            R.drawable.lemon_squeeze,
+            R.drawable.lemon_drink,
+            R.drawable.lemon_restart
     };
     private final String[] texts = {
             "Tap to the lemon tree to select a lemon.",
@@ -49,7 +49,7 @@ public class MainActivity extends AppCompatActivity {
            squeezeRemaining = savedInstanceState.getInt(SQUEEZE_KEY, 0);
        }
         updateUi();
-        mainBinding.imageView1.setOnClickListener(v -> handleImageClick());
+        mainBinding.lemonImage.setOnClickListener(v -> handleImageClick());
     }
     protected void onSaveInstanceState(Bundle outState) {
         super.onSaveInstanceState(outState);
@@ -76,8 +76,8 @@ public class MainActivity extends AppCompatActivity {
 
     private void updateUi() {
         int index = currentState - 1;
-        mainBinding.imageView1.setImageResource(images[index]);
-        mainBinding.textView1.setText(texts[index]);
+        mainBinding.lemonImage.setImageResource(images[index]);
+        mainBinding.Text.setText(texts[index]);
     }
 }
 

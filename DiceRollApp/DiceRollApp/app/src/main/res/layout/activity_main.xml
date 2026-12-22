@@ -15,14 +15,15 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/dice1" />
+        app:layout_constraintVertical_bias="0.383"
+        app:srcCompat="@drawable/dice_1" />
 
     <Button
         android:id="@+id/button1"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="30dp"
-        android:backgroundTint="#E43535"
+        android:backgroundTint="#BA9DBF"
         android:text="Roll"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"

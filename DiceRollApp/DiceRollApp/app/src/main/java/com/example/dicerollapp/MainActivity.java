@@ -40,22 +40,22 @@ public class MainActivity extends AppCompatActivity {
         int drawableRes;
         switch (diceNumber) {
             case 1:
-                drawableRes = R.drawable.dice1;
+                drawableRes = R.drawable.dice_1;
                 break;
             case 2:
-                drawableRes = R.drawable.dice2;
+                drawableRes = R.drawable.dice_2;
                 break;
             case 3:
-                drawableRes = R.drawable.dice3;
+                drawableRes = R.drawable.dice_3;
                 break;
             case 4:
-                drawableRes = R.drawable.dice4;
+                drawableRes = R.drawable.dice_4;
                 break;
             case 5:
-                drawableRes = R.drawable.dice5;
+                drawableRes = R.drawable.dice_5;
                 break;
             default:
-                drawableRes = R.drawable.dice6;
+                drawableRes = R.drawable.dice_6;
                 break;
         }
         mainBinding.imageView1.setImageResource(drawableRes);

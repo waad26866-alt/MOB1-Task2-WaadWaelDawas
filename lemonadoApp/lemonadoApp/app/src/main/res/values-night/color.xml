@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="lemon_bg">#121212</color>
-    <color name="lemon_text">#FFFFFF</color>
+    <color name="bg_screen">#141414</color>
+    <color name="text_primary">#F3EFEA</color>
+    <color name="lemon_card_bg">#1E4D3B</color>
 </resources>
